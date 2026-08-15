@@ -1,0 +1,6 @@
+interface:
+  display_name: "style Brand Launch Video Star"
+  short_description: "Authentic, high-impact product launch films"
+  default_prompt: "Use $style-brand-launch-video-star to turn this company website or product imagery into a fast, authentic 15-30 second marketing film."
+policy:
+  allow_implicit_invocation: false
